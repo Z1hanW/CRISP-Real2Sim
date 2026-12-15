@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated research paper."
+title: "CRISP research implementation"
+type: software
+authors:
+  - family-names: "Wang"
+    given-names: "Zihan"
+  - family-names: "Wang"
+    given-names: "Jiashun"
+  - family-names: "Tan"
+    given-names: "Jeff"
+  - family-names: "Zhao"
+    given-names: "Yiwen"
+  - family-names: "Hodgins"
+    given-names: "Jessica"
+  - family-names: "Tulsiani"
+    given-names: "Shubham"
+  - family-names: "Ramanan"
+    given-names: "Deva"
+repository-code: "https://github.com/Z1hanW/CRISP-Real2Sim"
+preferred-citation:
+  type: conference-paper
+  title: "Contact-guided Real2Sim from Monocular Video with Planar Scene Primitives"
+  authors:
+    - family-names: "Wang"
+      given-names: "Zihan"
+    - family-names: "Wang"
+      given-names: "Jiashun"
+    - family-names: "Tan"
+      given-names: "Jeff"
+    - family-names: "Zhao"
+      given-names: "Yiwen"
+    - family-names: "Hodgins"
+      given-names: "Jessica"
+    - family-names: "Tulsiani"
+      given-names: "Shubham"
+    - family-names: "Ramanan"
+      given-names: "Deva"
+  year: 2026
+  url: "https://openreview.net/forum?id=xlr3NqxUqY"
+  collection-title: "International Conference on Learning Representations"
